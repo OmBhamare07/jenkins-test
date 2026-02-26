@@ -3,10 +3,10 @@
 ## MCQs Questions
 
 ### 1) What is Jenkins mainly used for?
-A Server Monitoring
-B Continuous Integration and Continuous Delivery
-C Database Management
-D Container Orchestration
+- A Server Monitoring
+- B Continuous Integration and Continuous Delivery
+- C Database Management
+- D Container Orchestration
 
 Ans: B
 
