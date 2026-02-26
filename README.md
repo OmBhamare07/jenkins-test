@@ -11,74 +11,74 @@
 Ans: B
 
 ### 2) Which type of job allows you to define build steps using code in Jenkins?
-A Freestyle Project
-B Pipeline Project
-C Multi-Configuration Project
-D External Job
+- A Freestyle Project
+- B Pipeline Project
+- C Multi-Configuration Project
+- D External Job
 
 Ans: B
 
 ### 3) Which file is used to define a pipeline in Jenkins?
-A pipeline.yaml
-B dockerfile
-C Jenkinsfile
-D build.gradle
+- A pipeline.yaml
+- B dockerfile
+- C Jenkinsfile
+- D build.gradle
 
 Ans: C
 
 ### 4)What is the purpose of a Jenkins Agent (Node)?
-A To store source code
-B To execute jobs assigned by the Jenkins controller
-C To manage plugins
-D To configure webhooks
+- A To store source code
+- B To execute jobs assigned by the Jenkins controller
+- C To manage plugins
+- D To configure webhooks
 
 Ans: B
 
 ### 5) Which plugin is required to connect Jenkins with GitHub?
-A Docker Plugin
-B Git Plugin
-C Kubernetes Plugin
-D Maven Plugin
+- A Docker Plugin
+- B Git Plugin
+- C Kubernetes Plugin
+- D Maven Plugin
 
 Ans: B
 
 ### 6) What is the purpose of a Webhook in Jenkins CI/CD?
-A To install plugins
-B To trigger build automatically on code push
-C To secure Jenkins server
-D To restart Jenkins
+- A To install plugins
+- B To trigger build automatically on code push
+- C To secure Jenkins server
+- D To restart Jenkins
 
 Ans: B
 
 ### 7) Which command is used inside Jenkins Pipeline to execute shell commands?
-A bash
-B cmd
-C sh
-D run
+- A bash
+- B cmd
+- C sh
+- D run
 
 Ans: C
 
 ### 8) What is the purpose of post block in Jenkins Pipeline?
-A Define environment variables
-B Execute steps after pipeline stages
-C Define agents
-D Install plugins
+- A Define environment variables
+- B Execute steps after pipeline stages
+- C Define agents
+- D Install plugins
 
 Ans: B
 
 ### 9) What is the use of sshagent in Jenkins Pipeline?
-A Install SSH on server
-B Store SSH keys
-C Use stored SSH credentials during execution
-D Restart SSH service
+- A Install SSH on server
+- B Store SSH keys
+- C Use stored SSH credentials during execution
+- D Restart SSH service
 
 Ans: C
 
 ### 10) What happens if a stage fails in Jenkins Pipeline (by default)?
-A The pipeline continues to next stage
-B The pipeline stops execution
-C Jenkins restarts automatically
-D All stages are skipped but marked successful
+- A The pipeline continues to next stage
+- B The pipeline stops execution
+- C Jenkins restarts automatically
+- D All stages are skipped but marked successful
 
 Ans: B
 
@@ -101,18 +101,21 @@ Create two Linux servers:
 - Install Jenkins
 - Configure required plugins
 - Configure SSH credentials
+
 [![qfzlQrG.md.png](https://iili.io/qfzlQrG.md.png)](https://freeimage.host/i/qfzlQrG)
 
 2) Target Server
 - Install nginx
 - Ensure port 80 is open
 - Website should be accessible via browser
+
 [![qfz0OjS.md.png](https://iili.io/qfz0OjS.md.png)](https://freeimage.host/i/qfz0OjS)
 
 ### Task 2: Create GitHub Repository
 - Create a new public GitHub repository:
         - gym-static-website
 - Add code and push to github
+
 [![qfzjpcP.md.png](https://iili.io/qfzjpcP.md.png)](https://freeimage.host/i/qfzjpcP)
 
 ### Task 3: Make Required Change
@@ -123,10 +126,12 @@ Hello from FitLife Gym
 Hi from FitLife Gym
 
 - Push the changes to GitHub.
+
 [![qfzNaLv.md.png](https://iili.io/qfzNaLv.md.png)](https://freeimage.host/i/qfzNaLv)
 
 ### Task 4: Configure Webhook
 - Configure GitHub webhook
+
 [![qfIOfJS.md.png](https://iili.io/qfIOfJS.md.png)](https://freeimage.host/i/qfIOfJS)
 
 - Trigger Jenkins job automatically on push
